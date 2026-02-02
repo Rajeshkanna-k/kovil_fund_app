@@ -157,7 +157,8 @@
           <%= link_to "தொகை (₹)",
             reports_kalvettu_path(
               sort: "amount",
-              direction: params[:direction] == "asc" ? "desc" : "asc"
+              direction: params[:direction] == "asc" ? "desc" : "asc",
+              page: nil
             ) %>
         </th>
 
