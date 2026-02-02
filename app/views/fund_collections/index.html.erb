@@ -111,7 +111,7 @@
           <td><%= fund.name %></td>
           <td><%= fund.area %></td>
           <td>₹ <%= fund.amount %></td>
-          <td><%= fund.payment_mode.capitalize %></td>
+          <td><%= fund.payment_mode&.capitalize || "-" %></td>
           <td><%= fund.created_at.strftime("%d-%m-%Y") %></td>
           <td>
             <%= link_to "✏️ திருத்து",
