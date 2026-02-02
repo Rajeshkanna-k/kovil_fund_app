@@ -175,7 +175,9 @@
             <td><%= fund.name %></td>
             <td><%= fund.area %></td>
             <td><strong>₹ <%= fund.amount %></strong></td>
-            <td class="hide-print"><%= fund.payment_mode.capitalize %></td>
+            <td class="hide-print">
+              <%= fund.payment_mode.present? ? fund.payment_mode.capitalize : "-" %>
+            </td>
             <td class="hide-print"><%= fund.created_at.strftime("%d-%m-%Y") %></td>
           </tr>
         <% end %>
