@@ -23,7 +23,7 @@ class FundCollectionsController < ApplicationController
     @total_amount = @funds.sum(:amount)
 
     # 📄 Pagination
-    @funds = @funds.page(params[:page]).per(10)
+    @funds = @funds.page(params[:page]).per(20)
 
     # 📑 PDF Support
     respond_to do |format|
